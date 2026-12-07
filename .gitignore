@@ -1,0 +1,5 @@
+modelo_ocr/
+__pycache__/
+*.pyc
+.env
+argos_data/
